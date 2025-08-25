@@ -1,0 +1,72 @@
+{
+  "modules": [
+    {
+      "title": "Set Up Your Workspace",
+      "category": "Prequel",
+      "tasks": [
+        {
+          "title": "Choose a code editor",
+          "subtasks": [
+            "Compare features of VS Code and VSCodium",
+            "Install your preferred editor"
+          ]
+        },
+        {
+          "title": "Set up your project folder",
+          "subtasks": [
+            "Create a parent folder for your fullstack project",
+            "Initialize version control with git",
+            "Open folder in your code editor"
+          ]
+        },
+        {
+          "title": "Install essential tools",
+          "subtasks": [
+            "Install Node.js and npm",
+            "Install Git",
+            "Test installations with terminal commands"
+          ]
+        },
+          {
+      "title": "Install Git Bash and integrate with editor",
+      "subtasks": [
+        "Download and install Git Bash from the official site",
+        "Open VS Code command palette (Ctrl+Shift+P)",
+        "Search for 'Terminal: Select Default Profile'",
+        "Choose 'Git Bash' as your default terminal",
+        "Open a new terminal to test the Git Bash integration"
+      ]
+    }
+      ]
+    },
+    {
+      "title": "Plan Your Project Structure",
+      "category": "Prequel",
+      "tasks": [
+        {
+          "title": "Define your project idea",
+          "subtasks": [
+            "Write a short one-sentence project description",
+            "List the core features you want to build"
+          ]
+        },
+        {
+          "title": "Sketch entities and relationships",
+          "subtasks": [
+            "Identify key data entities (e.g., Module, Task, Subtask)",
+            "Draw a simple ER diagram on paper or digitally",
+            "List relationships (e.g., one module has many tasks)"
+          ]
+        },
+        {
+          "title": "Decide on tech stack",
+          "subtasks": [
+            "Choose between SQL vs NoSQL (e.g., PostgreSQL or MongoDB)",
+            "Confirm Node.js will be your backend language",
+            "List all tech tools/libraries you plan to use"
+          ]
+        }
+      ]
+    }
+  ]
+}

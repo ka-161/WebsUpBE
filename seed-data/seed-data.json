@@ -1,0 +1,47 @@
+{
+  "modules": [
+    {
+      "title": "Run the Express Backend",
+      "category": "Backend",
+      "tasks": [
+        {
+          "title": "Install and configure nodemon",
+          "subtasks": [
+            "Install nodemon as a dev dependency",
+            "Add 'start' script to package.json",
+            "Verify nodemon is working via npm start"
+          ]
+        },
+        {
+          "title": "Test server locally",
+          "subtasks": [
+            "Run the server",
+            "Open http://localhost:3000 in the browser",
+            "Confirm you see the test message"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Set Up Mongoose Connection",
+      "category": "Backend",
+      "tasks": [
+        {
+          "title": "Install Mongoose",
+          "subtasks": [
+            "Run npm install mongoose",
+            "Check package.json for mongoose dependency"
+          ]
+        },
+        {
+          "title": "Connect to MongoDB",
+          "subtasks": [
+            "Import mongoose in app.js",
+            "Connect to local or Atlas MongoDB URI",
+            "Log success/failure in the console"
+          ]
+        }
+      ]
+    }
+  ]
+}
