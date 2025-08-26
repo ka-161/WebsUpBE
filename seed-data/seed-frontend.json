@@ -20,7 +20,7 @@
           ]
         },
         {
-          "title": "Create New Angular Project",
+          "title": "Create New Angular Project (standalone y/n)",
           "subtasks": [
             "inside 'parent' folder - npx @angular/cli@20 new WebsUpFE --style=scss --routing ",
             "enter new folder, here WebsUpFE - run ng server: npx ng serve --open",
@@ -30,7 +30,8 @@
       ]
 },
 
-    {      "title": "setup your project in Angular",
+    {
+      "title": "setup your project in Angular - narrow focus",
       "category": "Frontend",
       "tasks": [
         {
@@ -46,17 +47,28 @@
             "+",
             "+"
           ]
-        }
-        ,
+        },
         {
-          "title": "Create Components",
+          "title": "Create Components (standalone y/n)",
           "subtasks": [
-            "+",
-            "+",
-            "+"
+            "check if you need standalone components to fit your project or not",
+            "Create ModuleListComponent, TaskListComponent, SubtaskListComponent (naming convention class name PascalCase",
+            "Naming convention filename kebab, e.g. task-list",
+            "(npx) ng g c foldername/componentname",
+            "import into app.ts, selectors in html"
           ]
-        }
-        ,
+        },
+        {
+          "title": "Integrate Components",
+          "subtasks": [
+            "import into app.ts, other components",
+            "nesting?",
+            "for standalone - add CommonModule if probable use *ngIf, *ngFor (aka structural directives)",
+            "for traditional(not standalone) - integrate also in export in .ts files in @NgModule",
+            "selectors in .html",
+            "test compiling and show in localhost"
+          ]
+        },
         {
           "title": "Setup routing",
           "subtasks": [
@@ -64,8 +76,7 @@
             "+",
             "+"
           ]
-        }
-,
+        },
         {
           "title": "Build Layout",
           "subtasks": [
@@ -73,8 +84,7 @@
             "+",
             "+"
           ]
-        }
-        ,
+        },
         {
           "title": "Add logic/UI",
           "subtasks": [
@@ -82,8 +92,7 @@
             "+",
             "+"
           ]
-        }
-        ,
+        },
         {
           "title": "Commit to Git",
           "subtasks": [
@@ -97,6 +106,26 @@
             " git push -u origin main ",
             " setup dev branch: git checkout main // git checkout -b yournameofdevbranch",
             " git push -u origin yournameofdevbranch - from here on only git push necessary"
+          ]
+        }
+      ]
+    },
+
+    {      "title": "Expand your project in Angular - add remaining parts",
+      "category": "Frontend",
+      "tasks": [
+        {
+          "title": "+ ",
+          "subtasks": [
+            "+"
+          ]
+        },
+        {
+          "title": "+",
+          "subtasks": [
+            "+",
+            "+",
+            "+"
           ]
         }
       ]
