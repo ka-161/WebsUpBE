@@ -1,0 +1,68 @@
+that warning is about **line endings** — specifically, the difference between LF (Line Feed, used by Unix/Linux/macOS) and CRLF (Carriage Return + Line Feed, used by Windows).
+
+---
+
+### What it means:
+
+* Your files currently use LF (Unix-style line endings).
+* Git on your Windows machine is set up to convert LF to CRLF when checking out files.
+* This warning is just Git letting you know it will do this conversion next time it modifies the files.
+
+---
+
+### Is this a problem?
+
+**Not really!** It's a normal behavior on Windows and usually not something to worry about. But if you want to fix or control it, here’s how:
+
+---
+
+### How to handle line endings with Git
+
+1. **Configure Git to handle line endings automatically (recommended):**
+
+```bash
+git config --global core.autocrlf true
+```
+
+This means:
+
+* When you **commit**, Git converts CRLF to LF (Unix style) to keep the repo consistent.
+* When you **checkout**, Git converts LF to CRLF for Windows editors.
+
+---
+
+2. **If you want to enforce LF line endings (more common in cross-platform projects):**
+
+```bash
+git config --global core.autocrlf input
+```
+
+This converts CRLF to LF on commit but **doesn't** change line endings on checkout.
+
+---
+
+3. **To check current setting:**
+
+```bash
+git config --global core.autocrlf
+```
+
+---
+
+### Bonus: Add `.gitattributes` file to your repo root to enforce consistent endings
+
+Create a `.gitattributes` file with:
+
+```
+* text=auto
+```
+
+---
+
+### TL;DR:
+
+* The warning is normal on Windows.
+* Run `git config --global core.autocrlf true` to handle this smoothly.
+* Then commit as usual, no problem!
+
+---

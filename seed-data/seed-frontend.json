@@ -1,0 +1,105 @@
+{
+    "modules": [
+    { 
+      "title": "Create Angular Project",
+      "category": "Frontend",
+      "tasks": [
+        {
+          "title": "Check nvm",
+          "subtasks": [
+            "check version: nvm -v",
+            "check version node.js: node -v"
+          ]
+        },
+        {
+          "title": "Install Angular CLI",
+          "subtasks": [
+            "locally (inside 'project parent' folder) - npm install @angular/cli@20 --save-dev",
+            "check version, if not with @20: ",
+            " + "
+          ]
+        },
+        {
+          "title": "Create New Angular Project",
+          "subtasks": [
+            "inside 'parent' folder - npx @angular/cli@20 new WebsUpFE --style=scss --routing ",
+            "enter new folder, here WebsUpFE - run ng server: npx ng serve --open",
+            "add folder to workspace in VSC o que se elige"
+          ]
+        }
+      ]
+},
+
+    {      "title": "setup your project in Angular",
+      "category": "Frontend",
+      "tasks": [
+        {
+          "title": "start server everytime w. npx ng serve --open ",
+          "subtasks": [
+            "end with Ctrl + c"
+          ]
+        },
+        {
+          "title": "add scripts in package.json",
+          "subtasks": [
+            "add npm start",
+            "+",
+            "+"
+          ]
+        }
+        ,
+        {
+          "title": "Create Components",
+          "subtasks": [
+            "+",
+            "+",
+            "+"
+          ]
+        }
+        ,
+        {
+          "title": "Setup routing",
+          "subtasks": [
+            "+",
+            "+",
+            "+"
+          ]
+        }
+,
+        {
+          "title": "Build Layout",
+          "subtasks": [
+            "+",
+            "+",
+            "+"
+          ]
+        }
+        ,
+        {
+          "title": "Add logic/UI",
+          "subtasks": [
+            "+",
+            "+",
+            "+"
+          ]
+        }
+        ,
+        {
+          "title": "Commit to Git",
+          "subtasks": [
+            "initialize: git init",
+            "add .gitignore: echo 'node_modules/dist/.env' > .gitignore",
+            "Make sure file is named .gitignore, sometimes in VS Code .txt added",
+            "first commit: git add . (folder we are currently in) ",
+            "potential warning: LF vs CRLF, can ignore, or check BE/documents/gitformat.txt",
+            " git branch -M main ",
+            " git remote add url ",
+            " git push -u origin main ",
+            " setup dev branch: git checkout main // git checkout -b yournameofdevbranch",
+            " git push -u origin yournameofdevbranch - from here on only git push necessary"
+          ]
+        }
+      ]
+    }
+]
+}
