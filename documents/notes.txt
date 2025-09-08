@@ -1,2 +1,14 @@
 npm init -y
 npm install express mongoose
+
+
+📝 ERD Structure (Text-Based Sketch)
+┌────────────┐         ┌──────────────┐        ┌────────────────────┐
+│   User     │         │   UserModule │        │      Module        │
+├────────────┤         ├──────────────┤        ├────────────────────┤
+│ _id (PK)   │◄────┐   │ _id (PK)     │   ┌───►│ _id (PK)           │
+│ username   │     └──►│ userId (FK)  │   │    │ title              │
+│ email      │          │ moduleId (FK)│◄──┘    │ description        │
+│ password   │          │ completed[]  │        │ tasks[]            │
+│ role       │          │ addedAt      │        │ category           │
+└────────────┘          └──────────────┘        │ createdBy          │
