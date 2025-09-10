@@ -1,3 +1,13 @@
+#to turn back and undocument: git rm -r --cached documents/
+
+#node modules
 node_modules/
+
+#dont know, check what this was
 dist/
+
+#same
 .env
+
+#my notes and stuff
+documents/

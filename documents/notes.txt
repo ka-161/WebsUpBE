@@ -1,14 +1,38 @@
-npm init -y
-npm install express mongoose
+┌────────────┐          ┌───────────────┐          ┌───────────────┐
+│    User    │          │  UserModule   │          │    Module     │
+├────────────┤          ├───────────────┤          ├───────────────┤
+│ _id (PK)   │◄─────────│ userId (FK)   │─────────►│ _id (PK)      │
+│ username   │          │ moduleId (FK) │          │ title         │
+│ email      │          │ title         │          │ description   │
+│ password   │          │ description   │          │ category      │
+│ role       │          │ tasks[]       │          │ createdBy     │
+└────────────┘          │ addedAt       │          │ tasks[]       │
+                        │ completed[]   │          └───────────────┘
+                        └───────────────┘
 
+Module & UserModule both embed:
 
-📝 ERD Structure (Text-Based Sketch)
-┌────────────┐         ┌──────────────┐        ┌────────────────────┐
-│   User     │         │   UserModule │        │      Module        │
-├────────────┤         ├──────────────┤        ├────────────────────┤
-│ _id (PK)   │◄────┐   │ _id (PK)     │   ┌───►│ _id (PK)           │
-│ username   │     └──►│ userId (FK)  │   │    │ title              │
-│ email      │          │ moduleId (FK)│◄──┘    │ description        │
-│ password   │          │ completed[]  │        │ tasks[]            │
-│ role       │          │ addedAt      │        │ category           │
-└────────────┘          └──────────────┘        │ createdBy          │
+┌────────────┐
+│   Task     │
+├────────────┤
+│ _id (PK)   │
+│ title      │
+│ description│
+│ completed  │ (userModule only)
+│ subtasks[] │
+└────────────┘
+
+Subtask:
+
+┌────────────┐
+│  Subtask   │
+├────────────┤
+│ _id (PK)   │
+│ title      │
+│ completed  │ (userModule only)
+└────────────┘
+    • User has many UserModules (each is a customized copy of a Template Module).
+    • Each Module is a template that stays unchanged.
+    • Each UserModule holds its own copy of tasks and subtasks so users can edit freely.
+    • completed flags exist only in UserModule tasks and subtasks because templates are read-only.
+    • completed[] array in UserModule can track finished tasks/subtasks for convenience.
