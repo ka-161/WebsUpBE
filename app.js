@@ -1,11 +1,21 @@
 const express = require('express');
 const cors = require('cors');
+const moduleRoutes = require('./routes/module.routes');
 
-const app=express();
+const app = express();
 app.use(cors());
 app.use(express.json());
+app.use('/api', moduleRoutes);
 
-//Mock DB moved to data/mock.db.js
+module.exports = app;
+
+/*
+moved to server.js
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+*/
+
+/*Mock DB moved to data/mock.db.js and module.controller.js
 const { templates, userModules } = require('./data/mock.db');
 
 app.get('/api/modules/:id', (req, res) => {
@@ -36,12 +46,5 @@ app.get('/api/user-modules/:id', (req,res) => {
 })
 
 app.listen(3000, () => console.log('API listeing on Port 3000'));
+*/
 
-/**
-app.get('/', (req, res) => {
-    res.send('Hey from backendia');
-});
-
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
- */

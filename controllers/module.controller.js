@@ -1,7 +1,7 @@
 
 //exports.getTemplateById = syntax allows move route handler to separate file --> clearner + more scalable
 
-const { templates, userModules } = require('./data/mock.db');
+const { templates, userModules } = require('../data/mock.db');
 
 exports.getTemplateById = (req,res) => {
     const template = templates.find(t=> t._id ===req.params.id);
@@ -29,3 +29,5 @@ exports.getUserModuleById = (req, res) => {
     if (!module) return res.status(404).send('module not found');
     res.json(module);
 }
+
+console.log('module.controller.js is loaded');
