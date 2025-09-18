@@ -2,10 +2,11 @@
 
 const express = require('express');
 const router = express.Router();
-const moduleController = require('../controllers/module.controller');
+const controller = require('../controllers/module.controller');
 
-router.get('/modules/:id', moduleController.getTemplateById);
-router.post('/user-modules', moduleController.cloneTemplate);
-router.get('/user-modules/:id', moduleController.getUserModuleById);
+router.get('/templates/:id', controller.getTemplateById);
+router.get('/modules/:id', controller.getTemplateById);
+router.post('/user-templates', controller.cloneTemplate);
+router.get('/user-templates/:id', controller.getUserTemplateById);
 
 module.exports = router;
